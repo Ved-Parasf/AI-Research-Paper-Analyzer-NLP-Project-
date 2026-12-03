@@ -1,0 +1,3 @@
+PaperLens Complete — Point 2 Dataset Preparation + Longer Qwen Phase 2 Explanations
+Base: v9 full project with all previous fixes
+Status: SciBERT DATASET PREPARATION ready; SciBERT MODEL NOT TRAINED

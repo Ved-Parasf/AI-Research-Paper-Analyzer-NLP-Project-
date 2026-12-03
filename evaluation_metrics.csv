@@ -1,0 +1,2 @@
+﻿model,reference_words,generated_words,rouge1_precision,rouge1_recall,rouge1_f1,rouge2_f1,rougeL_f1,bertscore_precision,bertscore_recall,bertscore_f1,bertscore_backbone,automated_supported_rate,total_claims,review_required_claims
+Qwen3-8B,409,158,0.3772,0.1469,0.2114,0.0236,0.1074,0.7645,0.7055,0.7338,distilbert-base-uncased,1.0,7,0

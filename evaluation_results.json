@@ -1,0 +1,39 @@
+{
+  "model": "Qwen3-8B",
+  "summary_file": "C:\\Users\\Dell\\Music\\PaperLens_SciBERT_Integrated\\data\\summaries_phase3_abstractive\\a70c78e2b4db_0988ad8e8d34_20261122T124908077805Z_phase3_scientific.json",
+  "reference_file": "data\\references\\resnet_reference.txt",
+  "paper_file": "C:\\Users\\Dell\\Music\\PaperLens_SciBERT_Integrated\\data\\processed\\a70c78e2b4db.json",
+  "reference_words": 409,
+  "generated_words": 158,
+  "rouge": {
+    "rouge1_precision": 0.3772,
+    "rouge1_recall": 0.1469,
+    "rouge1_f1": 0.2114,
+    "rouge2_f1": 0.0236,
+    "rougeL_f1": 0.1074
+  },
+  "bertscore": {
+    "bertscore_precision": 0.7645,
+    "bertscore_recall": 0.7055,
+    "bertscore_f1": 0.7338,
+    "bertscore_backbone": "distilbert-base-uncased"
+  },
+  "factual_consistency": {
+    "total_claims": 7,
+    "supported_claims": 7,
+    "contradicted_claims": 0,
+    "insufficient_evidence_claims": 0,
+    "review_required_claims": 0,
+    "automated_supported_rate": 1.0,
+    "automated_contradiction_rate": 0.0,
+    "interpretation": "Automated evidence-verifier agreement. This is not independently established factual accuracy. Manually review claims and their original PDF passages."
+  },
+  "limitations": [
+    "ROUGE measures lexical overlap, not factual correctness.",
+    "BERTScore measures contextual similarity, not scientific truth.",
+    "An independent reference summary is required.",
+    "Automated factual verification can misclassify claims.",
+    "A separate human review is needed for factual accuracy.",
+    "Sentence-level claims may contain multiple scientific facts."
+  ]
+}

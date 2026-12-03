@@ -1,0 +1,7 @@
+# Install locally in the existing PaperLens virtual environment.
+# Qwen, BGE and SciBERT are hosted and trained REMOTELY.
+# Heavy torch/transformers models are not installed for the new main workflow.
+streamlit>=1.35,<2
+pymupdf>=1.24
+numpy>=1.24
+gradio_client>=1.0,<3

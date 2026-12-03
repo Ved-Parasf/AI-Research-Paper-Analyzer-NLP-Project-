@@ -1,0 +1,59 @@
+{
+  "dataset": "CSAbstruct",
+  "origin": "Allen Institute for AI, manually annotated computer-science abstracts",
+  "dataset_home": "https://huggingface.co/datasets/allenai/csabstruct",
+  "repository": "https://github.com/allenai/sequential_sentence_classification",
+  "license": "Apache-2.0 (source repository)",
+  "labels": [
+    "Background",
+    "Objective",
+    "Method",
+    "Result",
+    "Other"
+  ],
+  "splits": {
+    "train": {
+      "abstracts": 1668,
+      "labeled_sentences": 11333,
+      "label_counts": {
+        "Background": 3615,
+        "Method": 3621,
+        "Objective": 1325,
+        "Other": 350,
+        "Result": 2422
+      },
+      "raw_sha256": "0d184597fc87640e0a51d439ed3e3ccff68a28125da6151a3e86005b202829b1",
+      "source_url": "https://raw.githubusercontent.com/allenai/sequential_sentence_classification/master/data/CSAbstruct/train.jsonl"
+    },
+    "validation": {
+      "abstracts": 295,
+      "labeled_sentences": 2026,
+      "label_counts": {
+        "Background": 681,
+        "Method": 624,
+        "Objective": 244,
+        "Other": 67,
+        "Result": 410
+      },
+      "raw_sha256": "37d8fc9a932516b290afacd4d294111141ce31c503260de8be145bd4b28d62f5",
+      "source_url": "https://raw.githubusercontent.com/allenai/sequential_sentence_classification/master/data/CSAbstruct/dev.jsonl"
+    },
+    "test": {
+      "abstracts": 226,
+      "labeled_sentences": 1349,
+      "label_counts": {
+        "Background": 493,
+        "Method": 421,
+        "Objective": 155,
+        "Other": 61,
+        "Result": 219
+      },
+      "raw_sha256": "de6dfac6e8efed842b45764b1b1c551d72d14da849022544bba95a8a1dcc09cc",
+      "source_url": "https://raw.githubusercontent.com/allenai/sequential_sentence_classification/master/data/CSAbstruct/test.jsonl"
+    }
+  },
+  "total_labeled_sentences": 14708,
+  "total_abstracts": 2189,
+  "training_status": "NOT TRAINED: preparing labeled data only",
+  "scope_warning": "Labels are five rhetorical roles of sentences in ABSTRACTS, not the ten complete research-information fields of PaperLens. A future trained classifier can assist evidence selection; it cannot directly classify all ten headings or verify Qwen claims."
+}
